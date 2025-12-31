@@ -1,0 +1,7 @@
+{% extends 'skillsphere_app/base.html' %}
+{% block content %}
+<h2>My Courses</h2>
+{% for e in enrollments %}
+<p>{{ e.course.title }} - {{ e.status }}</p>
+{% endfor %}
+{% endblock %}

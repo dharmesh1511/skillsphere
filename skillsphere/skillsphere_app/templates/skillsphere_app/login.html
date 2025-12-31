@@ -1,0 +1,24 @@
+{% extends 'skillsphere_app/base.html' %}
+
+{% block content %}
+<h2>Login</h2>
+
+<form method="post">
+    {% csrf_token %}
+    
+    <div style="margin-bottom: 15px;">
+        <label for="id_username">Username:</label><br>
+        <input type="text" name="username" id="id_username" placeholder="Enter your username" required style="padding: 8px; width: 100%; max-width: 300px;">
+    </div>
+
+    <div style="margin-bottom: 15px;">
+        <label for="id_password">Password:</label><br>
+        <input type="password" name="password" id="id_password" placeholder="Enter your password" required style="padding: 8px; width: 100%; max-width: 300px;">
+    </div>
+
+    <button type="submit" class="button" style="padding: 10px 20px; background-color:#4CAF50; color:white; border:none; border-radius:4px; cursor:pointer;">Login</button>
+</form>
+
+<p style="margin-top:10px;">Don't have an account? <a href="{% url 'signup' %}">Sign Up</a></p>
+
+{% endblock %}

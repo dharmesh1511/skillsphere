@@ -1,0 +1,7 @@
+{% extends 'skillsphere_app/base.html' %}
+{% block content %}
+<h2>{{ course.title }}</h2>
+<p>{{ course.syllabus }}</p>
+<p>Fee: ₹{{ course.fee }}</p>
+<a href="/enroll/{{ course.id }}/">Enroll</a>
+{% endblock %}

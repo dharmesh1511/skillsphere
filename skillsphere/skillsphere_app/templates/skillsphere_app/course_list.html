@@ -1,0 +1,7 @@
+{% extends 'skillsphere_app/base.html' %}
+{% block content %}
+{% for course in courses %}
+<h3>{{ course.title }}</h3>
+<a href="/course/{{ course.id }}/">View</a>
+{% endfor %}
+{% endblock %}
